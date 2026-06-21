@@ -67,11 +67,13 @@ See individual project `CONTRIBUTING.md` for specifics.
 
 ---
 
-<h2 align="center">✦ Maintainers ✦</h2>
+<h2 align="center">✦ Developers ✦</h2>
 
-* [@xZepyx](https://github.com/xZepyx) — Founder & Maintainer
-* [@TanujairamV](https://github.com/TanujairamV) — Material UI and Feature Development
-* [@Saturno](https://github.com/Saturno-0) — Logical and Module Development
+* [@xZepyx](https://github.com/xZepyx) — Founder & Former Maintainer.
+* [@TanujairamV](https://github.com/TanujairamV) — Former Material UI and Feature Development.
+* [@Saturno](https://github.com/Saturno-0) — Former Logical and Module Developer.
+
+All of us have stepped back. I (xZepyx) still use nucleus. I might switch.
 
 <h2 align="center">✦ License ✦</h2>
 
