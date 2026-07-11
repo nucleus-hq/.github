@@ -1,6 +1,6 @@
 <div align="center">
 
-# ✦ Nucleus HQ ✦
+# ✦ nucleus-hq ✦
 
 <p align="center">
   <img src="https://img.shields.io/badge/Projects-Active-8b5cf6?style=for-the-badge&logo=github&logoColor=EDE9FE&labelColor=1E1B2E" />
@@ -17,6 +17,9 @@
 <h2 align="center">✦ Overview ✦</h2>
 
 nucleus-hq is the home for **nucleus-shell and its ecosystem** — a desktop shell built for usability, modularity, and composable design.
+
+> [!CAUTION]
+> nucleus-shell has been archived. No more support will be provided. Extensions and Themes are still availible and PRs can be made to request additions.
 
 > [!IMPORTANT]
 >
