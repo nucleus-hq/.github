@@ -19,7 +19,7 @@
 nucleus-hq is the home for **nucleus-shell and its ecosystem** — a desktop shell built for usability, modularity, and composable design.
 
 > [!CAUTION]
-> nucleus-shell has been archived. No more support will be provided. Extensions and Themes are still availible and PRs can be made to request additions.
+> nucleus-shell has been archived. No more support will be provided.
 
 > [!IMPORTANT]
 >
