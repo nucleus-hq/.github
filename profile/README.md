@@ -18,8 +18,9 @@
 
 nucleus-hq is the home for **nucleus-shell and its ecosystem** — a desktop shell built for usability, modularity, and composable design.
 
-> [!CAUTION]
-> nucleus-shell has been archived. No more support will be provided.
+> [!NOTE]
+> nucleus-shell is now back in development. Early development for v2 starting from 15 December. Until then bug fixes will arrive for v1.
+> Both palladium and nucleus will be merged together.
 
 > [!IMPORTANT]
 >
@@ -72,11 +73,13 @@ See individual project `CONTRIBUTING.md` for specifics.
 
 <h2 align="center">✦ Developers ✦</h2>
 
-* [@xZepyx](https://github.com/xZepyx) — Founder & Former Maintainer.
-* [@TanujairamV](https://github.com/TanujairamV) — Former Material UI and Feature Development.
-* [@Saturno](https://github.com/Saturno-0) — Former Logical and Module Developer.
+#### Active Devs:
 
-All of us have stepped back from development.
+* [@xZepyx](https://github.com/xZepyx) — Founder & Maintainer.
+
+####  Former Devs:
+* [@TanujairamV](https://github.com/TanujairamV) — Former Material UI and Feature Development.
+* [@Saturno](https://github.com/Saturno-0) — Former Logic and Module Developer.
 
 <h2 align="center">✦ License ✦</h2>
 
